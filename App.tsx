@@ -5,7 +5,7 @@ import Footer from './components/Footer';
 import InputForm from './components/InputForm';
 import AdviceCard from './components/AdviceCard';
 import ErrorMessage from './components/ErrorMessage';
-import { getSustainabilityAdvice, getFinancialAdvice } from './services/geminiService';
+import { getSustainabilityAdvice, getFinancialAdvice } from './services/aiService';
 import { AdviceResult, Source } from './types';
 import { LeafIcon, DollarIcon } from './constants';
 

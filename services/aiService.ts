@@ -1,7 +1,7 @@
 
 import { GoogleGenAI, GenerateContentResponse, Part } from "@google/genai";
 import { AdviceResult, GroundingChunk, Source } from "../types";
-import { GEMINI_MODEL_NAME } from "../constants";
+import { AI_MODEL_NAME } from "../constants";
 
 // Ensure API_KEY is set in the environment.
 // For local development, you might use a .env file and a library like dotenv,
@@ -67,7 +67,7 @@ const generateAdvice = async (
     }
     // Check for specific Gemini API error details if available
     if (error.response && error.response.data && error.response.data.error) {
-        errorMessage = `Gemini API Error: ${error.response.data.error.message}`;
+        errorMessage = `AI API Error: ${error.response.data.error.message}`;
     }
     return { text: `Failed to generate advice. ${errorMessage}`, sources: [] };
   }
