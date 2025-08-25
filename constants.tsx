@@ -4,6 +4,7 @@ import React from 'react';
 export const GEMINI_MODEL_NAME = "gemini-2.5-flash-preview-04-17";
 
 export const AppTitle = "GenAI Agent Sustainable Process Assistant";
+
 export const AppTagline = "AI-powered insights for greener and economically viable production.";
 
 export const LeafIcon: React.FC<{className?: string}> = ({ className }) => (
