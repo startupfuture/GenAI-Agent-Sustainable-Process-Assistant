@@ -1,0 +1,5 @@
+{
+  "name": "Sustainable Process Assistant",
+  "description": "An assistant to help find sustainable solutions and financial advice for product processes, powered by Gemini API.",
+  "requestFramePermissions": []
+}
